@@ -148,39 +148,46 @@
     <!-- Aurora overlay effect -->
     <div class="aurora-overlay"></div>
 
-    <!-- Navigation -->
-    <nav class="fixed top-0 w-full bg-dark-bg/90 backdrop-blur-md border-b border-dark-border z-50">
-        <div class="container mx-auto px-6 py-3">
-            <div class="flex justify-between items-center">
-                <div class="text-2xl font-bold gradient-text">Speak Through Data</div>
-                <ul class="hidden md:flex space-x-8">
-                    <li><a href="#home" class="hover:text-aurora-green transition">Home</a></li>
-                    <li><a href="#about" class="hover:text-aurora-green transition">About</a></li>
-                    <li><a href="#experience" class="hover:text-aurora-green transition">Experience</a></li>
-                    <li><a href="#projects" class="hover:text-aurora-green transition">projects</a></li>
-                    <li><a href="#skills" class="hover:text-aurora-green transition">Skills</a></li>
-                    <li><a href="#education" class="hover:text-aurora-green transition">Education</a></li>
-                    <li><a href="#Certifications" class="hover:text-aurora-green transition">Certifications</a></li>
-                    <li><a href="#contact" class="hover:text-aurora-green transition">Contact</a></li>
-                </ul>
-                <!-- Mobile menu button -->
-                <button class="md:hidden" onclick="toggleMobileMenu()">
-                    <i class="fas fa-bars text-xl"></i>
-                </button>
-            </div>
-            <!-- Mobile menu -->
-            <div id="mobileMenu" class="hidden md:hidden mt-4 space-y-2">
-                <a href="#home" class="block py-2 hover:text-aurora-green">Home</a>
-                <a href="#about" class="block py-2 hover:text-aurora-green">About</a>
-                <a href="#experience" class="block py-2 hover:text-aurora-green">Experience</a>
-                <a href="#projects" class="block py-2 hover:text-aurora-green">projects</a>
-                <a href="#skills" class="block py-2 hover:text-aurora-green">Skills</a>
-                <a href="#education" class="block py-2 hover:text-aurora-green">Education</a>
-                <a href="#Certifications" class="block py-2 hover:text-aurora-green">Certifications</a>   
-                <a href="#contact" class="block py-2 hover:text-aurora-green">Contact</a>
-            </div>
+
+<!-- Navigation -->
+<nav class="fixed top-0 w-full bg-dark-bg/90 backdrop-blur-md border-b border-dark-border z-50">
+    <div class="container mx-auto px-6 py-3">
+        <div class="flex justify-between items-center">
+            <div class="text-2xl font-bold gradient-text">Speak Through Data</div>
+
+            <!-- Desktop menu -->
+            <ul class="hidden md:flex space-x-8">
+                <li><a href="#home" class="hover:text-aurora-green transition">Home</a></li>
+                <li><a href="#about" class="hover:text-aurora-green transition">About</a></li>
+                <li><a href="#experience" class="hover:text-aurora-green transition">Experience</a></li>
+                <li><a href="#projects" class="hover:text-aurora-green transition">Projects</a></li>
+                <li><a href="#professional-training" class="hover:text-aurora-green transition">Professional Training</a></li>
+                <li><a href="#skills" class="hover:text-aurora-green transition">Skills</a></li>
+                <li><a href="#education" class="hover:text-aurora-green transition">Education</a></li>
+                <li><a href="#Certifications" class="hover:text-aurora-green transition">Certifications</a></li>
+                <li><a href="#contact" class="hover:text-aurora-green transition">Contact</a></li>
+            </ul>
+
+            <!-- Mobile menu button -->
+            <button class="md:hidden" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars text-xl"></i>
+            </button>
         </div>
-    </nav>
+
+        <!-- Mobile menu -->
+        <div id="mobileMenu" class="hidden md:hidden mt-4 space-y-2">
+            <a href="#home" class="block py-2 hover:text-aurora-green">Home</a>
+            <a href="#about" class="block py-2 hover:text-aurora-green">About</a>
+            <a href="#experience" class="block py-2 hover:text-aurora-green">Experience</a>
+            <a href="#projects" class="block py-2 hover:text-aurora-green">Projects</a>
+            <a href="#professional-training" class="block py-2 hover:text-aurora-green">Professional Training</a>
+            <a href="#skills" class="block py-2 hover:text-aurora-green">Skills</a>
+            <a href="#education" class="block py-2 hover:text-aurora-green">Education</a>
+            <a href="#Certifications" class="block py-2 hover:text-aurora-green">Certifications</a>
+            <a href="#contact" class="block py-2 hover:text-aurora-green">Contact</a>
+        </div>
+    </div>
+</nav>
 
     <!-- Hero Section -->
     <section id="home" class="min-h-screen flex items-center justify-center pt-20 relative">
@@ -235,46 +242,33 @@
     </div>
 </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="py-20 bg-dark-card/30">
-        <div class="container mx-auto px-6">
-            <h2 class="text-4xl font-bold text-center mb-12 gradient-text">Work Experience</h2>
-            <div class="max-w-4xl mx-auto space-y-8">
-                <div class="relative pl-8 border-l-2 border-aurora-green">
-                    <div class="absolute -left-2 top-0 w-4 h-4 bg-aurora-green rounded-full"></div>
-                    <div class="bg-dark-card p-6 rounded-lg card-hover">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-xl font-semibold text-aurora-green">Intern – Professional Supervision Initiative</h3>
-                            <span class="text-sm text-gray-400">Feb 2024 – Nov 2025</span>
-                        </div>
-                        <p class="text-gray-300 font-medium mb-2">BSF Bank</p>
-                        <ul class="text-gray-400 space-y-2">
-                        <li>• Completed the Professional Supervision Initiative.</li>
-                        <li>• Learned banking fundamentals and business operations.</li>
-                        <li>• Strengthened communication, teamwork, and time management skills.</li>
-                        <li>• Recognized among the program's top performers.</li>
-                       </ul>
-                    </div>
-                </div>
 
-                <div class="relative pl-8 border-l-2 border-aurora-blue">
-                    <div class="absolute -left-2 top-0 w-4 h-4 bg-aurora-blue rounded-full"></div>
-                    <div class="bg-dark-card p-6 rounded-lg card-hover">
-                        <div class="flex justify-between items-start mb-2">
-                            <h3 class="text-xl font-semibold text-aurora-blue">IT Intern </h3>
-                            <span class="text-sm text-gray-400">Mar 2025 – Jun 2025</span>
-                        </div>
-                        <p class="text-gray-300 font-medium mb-2">General Car Syndicate</p>
-                        <ul class="text-gray-400 space-y-2">
-                       <li>• Completed 600+ hours of IT internship.</li>
-                       <li>• Wrote SQL queries for data extraction and reporting.</li>
-                       <li>• Supported database analysis and reporting for decision-making.</li>
-                       </ul>
+<!-- Experience Section -->
+<section id="experience" class="py-20 bg-dark-card/30">
+    <div class="container mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-12 gradient-text">Work Experience</h2>
+        <div class="max-w-4xl mx-auto space-y-8">
+
+            <div class="relative pl-8 border-l-2 border-aurora-blue">
+                <div class="absolute -left-2 top-0 w-4 h-4 bg-aurora-blue rounded-full"></div>
+                <div class="bg-dark-card p-6 rounded-lg card-hover">
+                    <div class="flex justify-between items-start mb-2">
+                        <h3 class="text-xl font-semibold text-aurora-blue">IT Intern</h3>
+                        <span class="text-sm text-gray-400">Mar 2025 – Jun 2025</span>
                     </div>
+                    <p class="text-gray-300 font-medium mb-2">General Car Syndicate</p>
+                    <ul class="text-gray-400 space-y-2">
+                        <li>• Completed 600+ hours of IT internship.</li>
+                        <li>• Wrote SQL queries for data extraction and reporting.</li>
+                        <li>• Supported database analysis and reporting for decision-making.</li>
+                    </ul>
                 </div>
-             </div>
-          </div>
-    </section>
+            </div>
+
+        </div>
+    </div>
+</section>
+
 
         <!-- projects Section -->
 <section id="projects" class="py-20">
@@ -473,6 +467,71 @@
         </div>
     </div>
 </section>
+
+
+<!-- Professional Development & Training Section -->
+<section id="professional-training" class="py-20 bg-dark-card/30">
+    <div class="container mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-12 gradient-text">
+            Professional Development & Training
+        </h2>
+
+        <div class="max-w-4xl mx-auto space-y-8">
+
+            <!-- AI Engineering Bootcamp -->
+            <div class="relative pl-8 border-l-2 border-aurora-green">
+                <div class="absolute -left-2 top-0 w-4 h-4 bg-aurora-green rounded-full"></div>
+
+                <div class="bg-dark-card p-6 rounded-lg card-hover">
+                    <div class="flex justify-between items-start mb-2 flex-wrap gap-2">
+                        <h3 class="text-xl font-semibold text-aurora-green">
+                            AI Engineering Bootcamp
+                        </h3>
+                        <span class="text-sm text-gray-400">
+                            May 2026 – Jun 2026
+                        </span>
+                    </div>
+
+                    <p class="text-gray-300 font-medium mb-3">
+                        Saudi Digital Academy & WeCloudData
+                    </p>
+
+                    <ul class="text-gray-400 space-y-2">
+                        <li>• Completed intensive hands-on training in Machine Learning, Deep Learning, NLP, LLMs, RAG systems, AI Agents, and end-to-end AI solution development.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- BSF Professional Supervision Initiative -->
+            <div class="relative pl-8 border-l-2 border-aurora-blue">
+                <div class="absolute -left-2 top-0 w-4 h-4 bg-aurora-blue rounded-full"></div>
+
+                <div class="bg-dark-card p-6 rounded-lg card-hover">
+                    <div class="flex justify-between items-start mb-2 flex-wrap gap-2">
+                        <h3 class="text-xl font-semibold text-aurora-blue">
+                            Professional Supervision Initiative
+                        </h3>
+                        <span class="text-sm text-gray-400">
+                            Feb 2024 – Nov 2025
+                        </span>
+                    </div>
+
+                    <p class="text-gray-300 font-medium mb-3">
+                        BSF Bank
+                    </p>
+
+                    <ul class="text-gray-400 space-y-2">
+                        <li>• Participated in professional courses and initiatives to enhance knowledge and skills in banking services and workplace practices.</li>
+                        <li>• Gained insights into the latest trends and developments in the banking sector.</li>
+                        <li>• Recognized among the program's top performers during the closing ceremony.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
 
 <!-- Skills Section -->
 <section id="skills" class="py-20">
